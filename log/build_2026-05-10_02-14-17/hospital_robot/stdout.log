@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/hospital_robot/hospital_robot.egg-info
+writing ../../build/hospital_robot/hospital_robot.egg-info/PKG-INFO
+writing dependency_links to ../../build/hospital_robot/hospital_robot.egg-info/dependency_links.txt
+writing entry points to ../../build/hospital_robot/hospital_robot.egg-info/entry_points.txt
+writing requirements to ../../build/hospital_robot/hospital_robot.egg-info/requires.txt
+writing top-level names to ../../build/hospital_robot/hospital_robot.egg-info/top_level.txt
+writing manifest file '../../build/hospital_robot/hospital_robot.egg-info/SOURCES.txt'
+reading manifest file '../../build/hospital_robot/hospital_robot.egg-info/SOURCES.txt'
+writing manifest file '../../build/hospital_robot/hospital_robot.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pande/hospital_ws/build/hospital_robot/build
+creating /home/pande/hospital_ws/build/hospital_robot/build/lib
+creating /home/pande/hospital_ws/build/hospital_robot/build/lib/hospital_robot
+copying hospital_robot/__init__.py -> /home/pande/hospital_ws/build/hospital_robot/build/lib/hospital_robot
+running install
+running install_lib
+creating /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital_robot
+copying /home/pande/hospital_ws/build/hospital_robot/build/lib/hospital_robot/__init__.py -> /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital_robot
+byte-compiling /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital_robot/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index
+creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index
+creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index/packages
+copying resource/hospital_robot -> /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index/packages
+copying package.xml -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot
+creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+copying launch/gazebo.launch.py -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+copying launch/display.launch.py -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/urdf
+copying urdf/hospital_bot.urdf -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/urdf
+creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/meshes
+copying meshes/chassis.stl -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/meshes
+creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/config
+running install_egg_info
+Copying ../../build/hospital_robot/hospital_robot.egg-info to /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital_robot-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/pande/hospital_ws/build/hospital_robot/install.log'

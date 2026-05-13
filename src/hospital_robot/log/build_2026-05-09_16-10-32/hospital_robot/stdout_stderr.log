@@ -1,0 +1,29 @@
+running develop
+running egg_info
+creating hospital_robot.egg-info
+writing hospital_robot.egg-info/PKG-INFO
+writing dependency_links to hospital_robot.egg-info/dependency_links.txt
+writing entry points to hospital_robot.egg-info/entry_points.txt
+writing requirements to hospital_robot.egg-info/requires.txt
+writing top-level names to hospital_robot.egg-info/top_level.txt
+writing manifest file 'hospital_robot.egg-info/SOURCES.txt'
+reading manifest file 'hospital_robot.egg-info/SOURCES.txt'
+writing manifest file 'hospital_robot.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital-robot.egg-link (link to .)
+
+Installed /home/pande/hospital_ws/build/hospital_robot
+running symlink_data
+creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index
+creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index
+creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index/packages
+symbolically linking /home/pande/hospital_ws/build/hospital_robot/resource/hospital_robot -> /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index/packages
+symbolically linking /home/pande/hospital_ws/build/hospital_robot/package.xml -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot
+creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+symbolically linking /home/pande/hospital_ws/build/hospital_robot/launch/gazebo.launch.py -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+symbolically linking /home/pande/hospital_ws/build/hospital_robot/launch/display.launch.py -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/urdf
+symbolically linking /home/pande/hospital_ws/build/hospital_robot/urdf/hospital_bot.urdf -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/urdf
+creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/meshes
+symbolically linking /home/pande/hospital_ws/build/hospital_robot/meshes/chassis.stl -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/meshes
+creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/config

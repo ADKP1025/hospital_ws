@@ -1,0 +1,41 @@
+[1.231s] Invoking command in '/home/pande/hospital_ws/src/hospital_robot': PYTHONPATH=/home/pande/hospital_ws/build/hospital_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hospital_robot build --build-base /home/pande/hospital_ws/build/hospital_robot/build install --record /home/pande/hospital_ws/build/hospital_robot/install.log --single-version-externally-managed install_data
+[1.459s] running egg_info
+[1.459s] creating ../../build/hospital_robot/hospital_robot.egg-info
+[1.460s] writing ../../build/hospital_robot/hospital_robot.egg-info/PKG-INFO
+[1.461s] writing dependency_links to ../../build/hospital_robot/hospital_robot.egg-info/dependency_links.txt
+[1.462s] writing entry points to ../../build/hospital_robot/hospital_robot.egg-info/entry_points.txt
+[1.462s] writing requirements to ../../build/hospital_robot/hospital_robot.egg-info/requires.txt
+[1.462s] writing top-level names to ../../build/hospital_robot/hospital_robot.egg-info/top_level.txt
+[1.464s] writing manifest file '../../build/hospital_robot/hospital_robot.egg-info/SOURCES.txt'
+[1.466s] reading manifest file '../../build/hospital_robot/hospital_robot.egg-info/SOURCES.txt'
+[1.467s] writing manifest file '../../build/hospital_robot/hospital_robot.egg-info/SOURCES.txt'
+[1.468s] running build
+[1.468s] running build_py
+[1.468s] creating /home/pande/hospital_ws/build/hospital_robot/build
+[1.469s] creating /home/pande/hospital_ws/build/hospital_robot/build/lib
+[1.469s] creating /home/pande/hospital_ws/build/hospital_robot/build/lib/hospital_robot
+[1.470s] copying hospital_robot/__init__.py -> /home/pande/hospital_ws/build/hospital_robot/build/lib/hospital_robot
+[1.470s] running install
+[1.470s] running install_lib
+[1.472s] creating /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital_robot
+[1.473s] copying /home/pande/hospital_ws/build/hospital_robot/build/lib/hospital_robot/__init__.py -> /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital_robot
+[1.473s] byte-compiling /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital_robot/__init__.py to __init__.cpython-310.pyc
+[1.475s] running install_data
+[1.475s] creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index
+[1.476s] creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index
+[1.476s] creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index/packages
+[1.476s] copying resource/hospital_robot -> /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index/packages
+[1.476s] copying package.xml -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot
+[1.476s] creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+[1.477s] copying launch/gazebo.launch.py -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+[1.478s] copying launch/display.launch.py -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+[1.480s] creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/urdf
+[1.481s] copying urdf/hospital_bot.urdf -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/urdf
+[1.482s] creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/meshes
+[1.483s] copying meshes/chassis.stl -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/meshes
+[1.486s] creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/config
+[1.488s] running install_egg_info
+[1.491s] Copying ../../build/hospital_robot/hospital_robot.egg-info to /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital_robot-0.0.0-py3.10.egg-info
+[1.492s] running install_scripts
+[1.509s] writing list of installed files to '/home/pande/hospital_ws/build/hospital_robot/install.log'
+[1.536s] Invoked command in '/home/pande/hospital_ws/src/hospital_robot' returned '0': PYTHONPATH=/home/pande/hospital_ws/build/hospital_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hospital_robot build --build-base /home/pande/hospital_ws/build/hospital_robot/build install --record /home/pande/hospital_ws/build/hospital_robot/install.log --single-version-externally-managed install_data

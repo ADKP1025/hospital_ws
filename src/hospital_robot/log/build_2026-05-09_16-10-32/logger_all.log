@@ -1,0 +1,91 @@
+[0.276s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--base-paths', '/home/pande/hospital_ws/src/hospital_robot', '--build-base', '/home/pande/hospital_ws/build', '--install-base', '/home/pande/hospital_ws/install']
+[0.276s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='/home/pande/hospital_ws/build', install_base='/home/pande/hospital_ws/install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['/home/pande/hospital_ws/src/hospital_robot'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x760499d1fd60>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x760499e45180>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x760499e45180>>)
+[0.501s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.501s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.502s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.502s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.502s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.502s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/pande/hospital_ws/src/hospital_robot'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extension 'ignore'
+[0.502s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extension 'ignore_ament_install'
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extensions ['colcon_pkg']
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extension 'colcon_pkg'
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extensions ['colcon_meta']
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extension 'colcon_meta'
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extensions ['ros']
+[0.503s] Level 1:colcon.colcon_core.package_identification:_identify(/home/pande/hospital_ws/src/hospital_robot) by extension 'ros'
+[0.527s] DEBUG:colcon.colcon_core.package_identification:Package '/home/pande/hospital_ws/src/hospital_robot' with type 'ros.ament_python' and name 'hospital_robot'
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.563s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.563s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.565s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/pande/hospital_ws/install
+[0.567s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 344 installed packages in /opt/ros/humble
+[0.584s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'cmake_target' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'cmake_clean_first' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'cmake_force_configure' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'ament_cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'hospital_robot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.647s] DEBUG:colcon.colcon_core.verb:Building package 'hospital_robot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pande/hospital_ws/build/hospital_robot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pande/hospital_ws/install/hospital_robot', 'merge_install': False, 'path': '/home/pande/hospital_ws/src/hospital_robot', 'symlink_install': True, 'test_result_base': None}
+[0.647s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.649s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.649s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/pande/hospital_ws/src/hospital_robot' with build type 'ament_python'
+[0.650s] Level 1:colcon.colcon_core.shell:create_environment_hook('hospital_robot', 'ament_prefix_path')
+[0.653s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/hook/ament_prefix_path.ps1'
+[0.655s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/hook/ament_prefix_path.dsv'
+[0.655s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/hook/ament_prefix_path.sh'
+[0.657s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.657s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.083s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/pande/hospital_ws/src/hospital_robot'
+[1.083s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.083s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.703s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pande/hospital_ws/build/hospital_robot': PYTHONPATH=/home/pande/hospital_ws/build/hospital_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pande/hospital_ws/build/hospital_robot/build --no-deps symlink_data
+[2.454s] Level 1:colcon.colcon_core.shell:create_environment_hook('hospital_robot', 'pythonpath_develop')
+[2.455s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pande/hospital_ws/build/hospital_robot/share/hospital_robot/hook/pythonpath_develop.ps1'
+[2.456s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pande/hospital_ws/build/hospital_robot' returned '0': PYTHONPATH=/home/pande/hospital_ws/build/hospital_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pande/hospital_ws/build/hospital_robot/build --no-deps symlink_data
+[2.458s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pande/hospital_ws/build/hospital_robot/share/hospital_robot/hook/pythonpath_develop.dsv'
+[2.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pande/hospital_ws/build/hospital_robot/share/hospital_robot/hook/pythonpath_develop.sh'
+[2.462s] Level 1:colcon.colcon_core.environment:checking '/home/pande/hospital_ws/install/hospital_robot' for CMake module files
+[2.462s] Level 1:colcon.colcon_core.environment:checking '/home/pande/hospital_ws/install/hospital_robot' for CMake config files
+[2.463s] Level 1:colcon.colcon_core.environment:checking '/home/pande/hospital_ws/install/hospital_robot/lib'
+[2.463s] Level 1:colcon.colcon_core.environment:checking '/home/pande/hospital_ws/install/hospital_robot/bin'
+[2.463s] Level 1:colcon.colcon_core.environment:checking '/home/pande/hospital_ws/install/hospital_robot/lib/pkgconfig/hospital_robot.pc'
+[2.464s] Level 1:colcon.colcon_core.environment:checking '/home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages'
+[2.464s] Level 1:colcon.colcon_core.shell:create_environment_hook('hospital_robot', 'pythonpath')
+[2.464s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/hook/pythonpath.ps1'
+[2.465s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/hook/pythonpath.dsv'
+[2.465s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/hook/pythonpath.sh'
+[2.466s] Level 1:colcon.colcon_core.environment:checking '/home/pande/hospital_ws/install/hospital_robot/bin'
+[2.467s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hospital_robot)
+[2.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/package.ps1'
+[2.469s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/package.dsv'
+[2.471s] INFO:colcon.colcon_core.shell:Creating package script '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/package.sh'
+[2.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/package.bash'
+[2.477s] INFO:colcon.colcon_core.shell:Creating package script '/home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/package.zsh'
+[2.477s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pande/hospital_ws/install/hospital_robot/share/colcon-core/packages/hospital_robot)
+[2.479s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.480s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.480s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.481s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.527s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[2.527s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.527s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.527s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.527s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[2.528s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.528s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pande/hospital_ws/install/local_setup.ps1'
+[2.530s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/pande/hospital_ws/install/_local_setup_util_ps1.py'
+[2.532s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pande/hospital_ws/install/setup.ps1'
+[2.533s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pande/hospital_ws/install/local_setup.sh'
+[2.534s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/pande/hospital_ws/install/_local_setup_util_sh.py'
+[2.535s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pande/hospital_ws/install/setup.sh'
+[2.537s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pande/hospital_ws/install/local_setup.bash'
+[2.537s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pande/hospital_ws/install/setup.bash'
+[2.539s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pande/hospital_ws/install/local_setup.zsh'
+[2.540s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pande/hospital_ws/install/setup.zsh'

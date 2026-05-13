@@ -1,0 +1,31 @@
+[1.050s] Invoking command in '/home/pande/hospital_ws/build/hospital_robot': PYTHONPATH=/home/pande/hospital_ws/build/hospital_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pande/hospital_ws/build/hospital_robot/build --no-deps symlink_data
+[1.505s] running develop
+[1.753s] running egg_info
+[1.754s] creating hospital_robot.egg-info
+[1.754s] writing hospital_robot.egg-info/PKG-INFO
+[1.754s] writing dependency_links to hospital_robot.egg-info/dependency_links.txt
+[1.755s] writing entry points to hospital_robot.egg-info/entry_points.txt
+[1.755s] writing requirements to hospital_robot.egg-info/requires.txt
+[1.755s] writing top-level names to hospital_robot.egg-info/top_level.txt
+[1.756s] writing manifest file 'hospital_robot.egg-info/SOURCES.txt'
+[1.758s] reading manifest file 'hospital_robot.egg-info/SOURCES.txt'
+[1.759s] writing manifest file 'hospital_robot.egg-info/SOURCES.txt'
+[1.762s] running build_ext
+[1.762s] Creating /home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages/hospital-robot.egg-link (link to .)
+[1.764s] 
+[1.764s] Installed /home/pande/hospital_ws/build/hospital_robot
+[1.764s] running symlink_data
+[1.764s] creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index
+[1.765s] creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index
+[1.765s] creating /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index/packages
+[1.766s] symbolically linking /home/pande/hospital_ws/build/hospital_robot/resource/hospital_robot -> /home/pande/hospital_ws/install/hospital_robot/share/ament_index/resource_index/packages
+[1.766s] symbolically linking /home/pande/hospital_ws/build/hospital_robot/package.xml -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot
+[1.767s] creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+[1.767s] symbolically linking /home/pande/hospital_ws/build/hospital_robot/launch/gazebo.launch.py -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+[1.767s] symbolically linking /home/pande/hospital_ws/build/hospital_robot/launch/display.launch.py -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/launch
+[1.768s] creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/urdf
+[1.768s] symbolically linking /home/pande/hospital_ws/build/hospital_robot/urdf/hospital_bot.urdf -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/urdf
+[1.769s] creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/meshes
+[1.769s] symbolically linking /home/pande/hospital_ws/build/hospital_robot/meshes/chassis.stl -> /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/meshes
+[1.769s] creating /home/pande/hospital_ws/install/hospital_robot/share/hospital_robot/config
+[1.804s] Invoked command in '/home/pande/hospital_ws/build/hospital_robot' returned '0': PYTHONPATH=/home/pande/hospital_ws/build/hospital_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pande/hospital_ws/install/hospital_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pande/hospital_ws/build/hospital_robot/build --no-deps symlink_data
